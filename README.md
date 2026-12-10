@@ -54,6 +54,4 @@ I am eager to learn, collaborate, and create meaningful impact through technolog
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
 </div>
-![<img width="736" height="736" alt="download (4)" src="https://github.com/user-attachments/assets/0c34d3a5-c54c-48b4-9c6a-52506df7ce37" />
-](<img width="736" height="736" alt="download (4)" src="https://github.com/user-attachments/assets/d34baf59-d38d-4ba2-b780-f565a8001fa6" />
-)
+
