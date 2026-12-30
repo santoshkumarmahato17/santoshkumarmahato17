@@ -5,7 +5,9 @@
   <img align="right" width="40%" src="https://owlbertsio-resized.s3.amazonaws.com/Popper.psd.full.png">
 </div>
 
-# <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> ɪ'ᴍ SANTOSH! 
+# <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> ɪ'ᴍ SANTOSH!
+  TARGET -> ![Offensive Security](https://img.shields.io/badge/Offensive-Security-1e2330?style=for-the-badge&logo=kalilinux&logoColor=white)
+---
 *Gssoc'26 Contributer (Developer / Programmer)*
 <br /> 
 
